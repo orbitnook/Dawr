@@ -234,7 +234,7 @@
         <div class="legal-hero-inner">
           <p class="eyebrow">Privacy policy</p>
           <h1 id="legal-title">DAWR Privacy Policy</h1>
-          <p class="updated">Last Updated: July 2026</p>
+          <p class="updated">Last Updated: November 2026</p>
         </div>
       </section>
 
@@ -262,6 +262,7 @@
           <li>Personal information, such as your preferred name.</li>
           <li>Menstrual and cycle information, including period dates, cycle history, typical cycle length, typical period length, learned averages, pregnancy status, postpartum status, and related menstrual tracking information.</li>
           <li>Fasting information, including days marked as fasting, missed Ramadan fasts, repaid Ramadan fasts, Qadha tracking history, and Islamic (Hijri) and Gregorian calendar fasting records.</li>
+          <li>Daily Notes, including any optional feeling, experience tags, and free text you choose to record for a date.</li>
           <li>App preferences, including notification preferences, reminder times, backup preferences, Google backup status, and other application settings.</li>
           <li>Backup metadata, such as backup creation time, export time, schema version, application version, and device identifier where applicable.</li>
         </ul>
@@ -271,14 +272,14 @@
         <p>By default, all of your tracking data is stored locally on your device.</p>
         <p>DAWR does not require you to create an account to use the application.</p>
         <p>
-          Your menstrual records, fasting history, cycle predictions, and
+          Your menstrual records, fasting history, Daily Notes, cycle predictions, and
           settings remain on your device unless you choose one of the optional
           backup methods described below.
         </p>
 
         <h2>3. Optional Google Drive Backup</h2>
         <p>DAWR offers an optional Google Drive backup feature.</p>
-        <p>If you choose to sign in with Google and enable automatic or manual cloud backup, your backup is stored in your own Google Drive AppData folder.</p>
+        <p>If you choose to sign in with Google and enable automatic or manual cloud backup, your backup, including Daily Notes, is stored in your own Google Drive AppData folder.</p>
         <p>This folder is private to your Google account, is not visible in your normal Google Drive files, and can only be accessed by DAWR.</p>
         <p>DAWR only requests the Google permissions required for authentication and access to your app's backup folder.</p>
         <p>DAWR does not access your personal Google Drive files, emails, contacts, or other Google data.</p>
@@ -295,16 +296,21 @@
           <li>Google Sign-In, used only if you choose to connect your Google account for cloud backup.</li>
           <li>Google Drive AppData, used only if you enable cloud backups.</li>
           <li>A Hijri calendar service, used to help keep Hijri and Gregorian dates aligned accurately.</li>
+          <li>The Fawaz Ahmed Hadith API, accessed through jsDelivr (<code>cdn.jsdelivr.net</code>), which DAWR may use to retrieve the full hadith narration when you view certain Islamic Guidance entries.</li>
         </ul>
+        <p>For a hadith lookup, DAWR sends the hadith edition and reference number. The third-party service may also receive standard connection information, including your public IP address and the time of the request. The requested reference may indirectly indicate the type of guidance being viewed, including menstrual-related guidance.</p>
+        <p>DAWR does not explicitly send your recorded menstrual dates, cycle history, pregnancy status, fasting records, notes, or other tracker records as part of this request. Successfully downloaded narrations are normally cached locally on your device for 30 days to reduce repeated requests.</p>
         <p>The Hijri calendar service is not used to predict menstrual cycles or fasting history. Menstrual predictions are calculated locally on your device.</p>
 
         <h2>6. How DAWR Uses Your Information</h2>
-        <p>Your information is used only to provide the features of the application, including menstrual tracking, cycle prediction, fasting tracking, Qadha tracking, pregnancy and postpartum tracking, reminders and notifications, backup, and restore.</p>
+        <p>Your information is used only to provide the features of the application, including menstrual tracking, cycle prediction, fasting tracking, Qadha tracking, Daily Notes, pregnancy and postpartum tracking, reminders and notifications, backup, and restore.</p>
+        <p>DAWR does not send Daily Notes to analytics or external processing services, and does not automatically interpret or diagnose their contents.</p>
+        <p>When automatic Islamic Guidance updates are enabled, DAWR checks its official website (dawrapp.netlify.app) for updated guidance. The website may receive standard connection information, such as your public IP address and the time of the request. DAWR does not send tracker records or other personal information stored in the app as part of these requests.</p>
         <p>DAWR does not use your information for advertising, profiling, or marketing.</p>
 
         <h2>7. Data Sharing</h2>
         <p>DAWR does not sell your personal information.</p>
-        <p>DAWR does not share your menstrual records, fasting records, or religious tracking data with advertisers, marketing companies, or other users.</p>
+        <p>DAWR does not share your menstrual records, fasting records, Daily Notes, or religious tracking data with advertisers, marketing companies, or other users.</p>
         <p>Cloud backups remain within your own Google account if you choose to enable them.</p>
 
         <h2>8. Notifications</h2>

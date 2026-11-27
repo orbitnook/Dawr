@@ -1,0 +1,816 @@
+{
+  "schemaVersion": 1,
+  "contentVersion": "1.0.0",
+  "status": "published",
+  "publishedAt": "2026-11-19T15:00:33.413Z",
+  "phases": {
+    "menstrual": {
+      "title": "A season of rest, not absence",
+      "body": "Menstruation is part of the natural condition Allah created in the daughters of Adam. You are exempt from salah and fasting — this is mercy, not loss. Your worship continues in other forms.",
+      "entries": [
+        {
+          "id": "menstrual-fiqh-01",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Salah is not made up after your period. Only the missed Ramadan fasts are made up later.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "We were ordered to make up the fasts, but we were not ordered to make up the prayers.",
+          "source": "Sahih Muslim 335"
+        },
+        {
+          "id": "menstrual-fiqh-02",
+          "category": "fiqh",
+          "evidenceType": "quran",
+          "guidance": "When your bleeding ends, perform ghusl with the intention of purification, and your salah and fasting resume from that moment.",
+          "quoteLabel": "Qur'an",
+          "quote": "They ask you about menstruation. Say: It is harm, so keep away from wives during menstruation, and do not approach them until they are pure.",
+          "source": "Quran 2:222; consensus of the four schools"
+        },
+        {
+          "id": "menstrual-fiqh-03",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Istihada (prolonged or irregular bleeding outside a recognised cycle) is not menstruation — it does not exempt from salah. Perform wudu before each prayer and continue your worship. Fatimah bint Abi Hubaysh had this condition and Aisha (RA) transmitted the ruling of the Prophet ﷺ to her.",
+          "source": "Sahih al-Bukhari 228; Sahih Muslim 333"
+        },
+        {
+          "id": "menstrual-fiqh-04",
+          "category": "fiqh",
+          "evidenceType": "scholarly",
+          "guidance": "Reciting the Quran from memory during menstruation is permitted by the Maliki school and one position in the Hanbali school, especially to prevent forgetting it. Other schools hold it is not permitted. Follow the guidance of a scholar you trust — the difference of opinion is well-established.",
+          "source": "Imam Malik, Al-Mudawwana; Ibn Qudamah, Al-Mughni 1/191; Ibn Taymiyyah, Majmu' al-Fatawa 26/191"
+        },
+        {
+          "id": "menstrual-fiqh-05",
+          "category": "fiqh",
+          "evidenceType": "scholarly",
+          "guidance": "Dhikr, dua, seeking knowledge, listening to the Quran, and giving in charity are all open to you during menstruation. The remembrance of Allah is not bound to a state of ritual purity — this is the position of the majority of scholars.",
+          "source": "Ibn Taymiyyah, Majmu' al-Fatawa 21/460; majority scholarly position"
+        },
+        {
+          "id": "menstrual-fiqh-06",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "A husband may enjoy closeness with his wife during her period in all ways except intercourse. This is a mercy — neither total distance nor overstepping the boundary.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "Do everything except intercourse.",
+          "source": "Sahih Muslim 302; Sunan Abu Dawud 272"
+        },
+        {
+          "id": "menstrual-seerah-01",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Aisha (RA) performed every rite of Hajj while menstruating — except tawaf around the Ka'bah — on the Prophet's ﷺ instruction. Her worship was not cancelled; it was adjusted. A menstruating woman is not excluded from the house of Allah or from the journey.",
+          "source": "Sahih al-Bukhari 305",
+          "apiEdition": "eng-bukhari",
+          "apiNumber": 305
+        },
+        {
+          "id": "menstrual-seerah-02",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "The Prophet ﷺ used to recite the Quran while resting his head in Aisha's (RA) lap during her period. Her state did not make her less worthy of his closeness — it made him more attentive to her.",
+          "source": "Sahih al-Bukhari 297",
+          "apiEdition": "eng-bukhari",
+          "apiNumber": 297
+        },
+        {
+          "id": "menstrual-seerah-03",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Umm Habiba (RA) suffered from prolonged bleeding for seven years. She asked the Prophet ﷺ, who guided her to bathe, perform wudu before each prayer, and continue her worship. Relief came with knowledge.",
+          "source": "Sahih Muslim 334 (via Zaynab bint Jahsh, related reports)"
+        },
+        {
+          "id": "menstrual-seerah-04",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "The Prophet ﷺ instructed that menstruating women should attend the Eid prayer grounds and witness the khutbah, even if they could not pray in the prayer area itself.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "Let them witness the goodness and the gathering of the believers.",
+          "source": "Sahih al-Bukhari 302; Sahih Muslim 890",
+          "apiEdition": "eng-bukhari",
+          "apiNumber": 302
+        },
+        {
+          "id": "menstrual-spiritual-01",
+          "category": "spiritual",
+          "evidenceType": "scholarly",
+          "guidance": "Dhikr, dua, listening to the Quran, sending blessings on the Prophet ﷺ, seeking knowledge, and giving in charity are all open to you. The heart is never in a state that closes it from Allah.",
+          "source": "Ibn Taymiyyah, Majmu' al-Fatawa 26/191; majority scholarly position"
+        },
+        {
+          "id": "menstrual-spiritual-02",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "These two phrases are light on the tongue, heavy on the scale, and beloved to the Most Merciful. They are yours at any time, in any state.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "SubhanAllah wa bihamdihi, SubhanAllah al-Adhim",
+          "source": "Sahih al-Bukhari 6682; Sahih Muslim 2694",
+          "apiEdition": "eng-bukhari",
+          "apiNumber": 6682
+        },
+        {
+          "id": "menstrual-spiritual-03",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Charity does not require ritual purity. Aisha (RA) gave generously throughout her life, including during her period. Give, remember, reflect — none of these are closed to you.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "Every act of kindness is charity.",
+          "source": "Sahih Muslim 1005; Sahih al-Bukhari 6021"
+        },
+        {
+          "id": "menstrual-spiritual-04",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "A quiet, powerful form of worship that belongs to any state.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "Whoever says SubhanAllah 100 times in the morning and evening, no one will bring more good deeds on the Day of Resurrection than her — except one who said the same or more.",
+          "source": "Sahih Muslim 2692"
+        },
+        {
+          "id": "menstrual-health-01",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Iron-rich foods — dates, lentils, red meat, leafy greens — and warm fluids help with fatigue and cramps during menstruation. The Prophet ﷺ recommended dates consistently; they are also among the best sources of natural iron and minerals.",
+          "source": "General medical guidance; Mayo Clinic"
+        },
+        {
+          "id": "menstrual-health-02",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Heat therapy (a warm compress, hot water bottle, or warm bath) has been shown in clinical trials to relieve period pain as effectively as ibuprofen in some cases — with no side effects. Gentle warmth to the lower abdomen for 20–30 minutes is well-evidenced.",
+          "source": "NHS; Cochrane systematic review (Akin et al.)"
+        },
+        {
+          "id": "menstrual-health-03",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Track the length and heaviness of your period over several months. Soaking through a pad or tampon in under an hour, passing large clots, or bleeding for more than seven days are signs to discuss with a doctor. You are a steward of the body Allah entrusted to you.",
+          "source": "ACOG (American College of Obstetricians and Gynecologists)"
+        },
+        {
+          "id": "menstrual-health-04",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Gentle movement — a short walk, light stretching, or yoga — may reduce period pain by improving blood flow and releasing endorphins. Rest fully when you need it; move gently when you can. Both are valid forms of care.",
+          "source": "NHS Women's Health; evidence-based medical guidance"
+        }
+      ]
+    },
+    "follicular": {
+      "title": "Strength returning",
+      "body": "After ghusl, your full worship resumes. This is a renewed window — the body and the heart often feel lighter. A good time for habits that need consistency.",
+      "entries": [
+        {
+          "id": "follicular-fiqh-01",
+          "category": "fiqh",
+          "evidenceType": "quran",
+          "guidance": "If you have missed Ramadan fasts because of your period, make them up before the next Ramadan where possible. Make them up at the pace that is sustainable.",
+          "quoteLabel": "Qur'an",
+          "quote": "…then a number of other days. Allah desires ease for you and does not desire hardship.",
+          "source": "Quran 2:184–185"
+        },
+        {
+          "id": "follicular-fiqh-02",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "The first thing a person is asked about on the Day of Judgement is their salah. The prayer has returned in full — establish it at its times, and the rest of your worship will align.",
+          "source": "Sunan al-Nasa'i 465; Jami' at-Tirmidhi 413 (sahih)"
+        },
+        {
+          "id": "follicular-fiqh-03",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Sunnah fasts — Monday, Thursday, and the White Days (13th, 14th, 15th of the Hijri month) — are available again. The Prophet ﷺ fasted these days consistently. If you have qadha fasts to make up, these are good days to do so.",
+          "source": "Sahih Muslim 1162; Sunan Abu Dawud 2449"
+        },
+        {
+          "id": "follicular-fiqh-04",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Giving in sadaqah is encouraged for women specifically. Aisha (RA) kept her sadaqah box available throughout the month.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "O women, give in charity — I have seen that you are the majority of the people of the Fire.",
+          "source": "Sahih al-Bukhari 1462; Sahih Muslim 1000"
+        },
+        {
+          "id": "follicular-seerah-01",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Aisha (RA) did not rush or panic; she made up her missed fasts faithfully, season by season.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "I used to have fasts to make up from Ramadan, and I could only make them up in Sha'ban — because of my closeness to the Messenger of Allah ﷺ.",
+          "source": "Sahih al-Bukhari 1950; Sahih Muslim 1146",
+          "apiEdition": "eng-bukhari",
+          "apiNumber": 1950
+        },
+        {
+          "id": "follicular-seerah-02",
+          "category": "seerah",
+          "evidenceType": "seerah",
+          "guidance": "Aisha (RA) narrated over 2,200 hadith and was one of the foremost scholars of her generation. The senior companions would send questions to her when they were uncertain. Knowledge-seeking was her lifelong practice — not a phase but a continuous act of worship.",
+          "source": "Al-Dhahabi, Siyar A'lam al-Nubala' 2/139"
+        },
+        {
+          "id": "follicular-seerah-03",
+          "category": "seerah",
+          "evidenceType": "seerah",
+          "guidance": "Nusaybah bint Ka'b (Umm Umarah, RA) fought to defend the Prophet ﷺ at the Battle of Uhud, receiving twelve sword wounds. She trained herself for strength and used it in service of the deen. Physical strength and spiritual devotion belonged together in her life.",
+          "source": "Ibn Hisham, As-Sirah an-Nabawiyyah; Ibn Sa'd, At-Tabaqat al-Kubra"
+        },
+        {
+          "id": "follicular-seerah-04",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "hasan",
+          "guidance": "Umm Sulaym (RA) gave Islam itself as her mahr (dowry) when she married Abu Talha — she would not marry him until he accepted Islam. Her faith was her most prized possession, and she made it the foundation of her home.",
+          "source": "Sunan al-Nasa'i 3341 (sahih chain); Sahih al-Bukhari 1982"
+        },
+        {
+          "id": "follicular-spiritual-01",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Start small and keep it. A daily Quran page, a fixed dhikr, a consistent sadaqah — these outlast the intense but inconsistent surges.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "The most beloved deeds to Allah are those done consistently, even if they are few.",
+          "source": "Sahih al-Bukhari 6464; Sahih Muslim 783",
+          "apiEdition": "eng-bukhari",
+          "apiNumber": 6464
+        },
+        {
+          "id": "follicular-spiritual-02",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "The follicular phase, when energy and clarity return, is a good time to resume a class, read a book of fiqh, or listen to a lecture. Knowledge is worship in every state.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "Seeking knowledge is an obligation upon every Muslim.",
+          "source": "Sunan Ibn Majah 224 (graded sahih by Al-Albani)"
+        },
+        {
+          "id": "follicular-spiritual-03",
+          "category": "spiritual",
+          "evidenceType": "quran",
+          "guidance": "Gratitude for the return of full worship is itself an act of worship. Begin your prayer after ghusl with the awareness that this return is a gift. Shukr — gratitude expressed in the heart, on the tongue, and through the limbs — is a sustained form of remembrance.",
+          "quoteLabel": "Qur'an",
+          "quote": "If you are grateful, I will surely increase you.",
+          "source": "Qur'an 14:7"
+        },
+        {
+          "id": "follicular-health-01",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Iron stores that may have dropped during menstruation begin rebuilding in the follicular phase. Pair iron-rich foods (meat, lentils, spinach) with vitamin C (citrus, tomatoes) to improve absorption — vitamin C can increase iron absorption by up to three times.",
+          "source": "NHS; Mayo Clinic iron absorption guidance"
+        },
+        {
+          "id": "follicular-health-02",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Estrogen rises in the follicular phase, supporting mood stability, memory consolidation, and physical resilience. This is a reliable window to build or restart habits — not because you must, but because the body is naturally cooperative.",
+          "source": "Evidence-based medical guidance; ACOG"
+        },
+        {
+          "id": "follicular-health-03",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "This is one of the best times in the cycle to begin or strengthen an exercise habit. Recovery is faster, energy is rising, and the mood tends to be more stable and optimistic. Use it without pressure — consistency over intensity.",
+          "source": "ACOG; NHS exercise in the menstrual cycle guidance"
+        }
+      ]
+    },
+    "ovulation": {
+      "title": "Peak vitality — turn outward",
+      "body": "Energy and mood often peak around ovulation. A good time for community, learning, family ties, and acts of worship that benefit others.",
+      "entries": [
+        {
+          "id": "ovulation-fiqh-01",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "grade": "hasan",
+          "guidance": "Deeds are presented to Allah on Mondays and Thursdays — the Prophet ﷺ liked his deeds to be presented while he was fasting. If you have the energy and no qadha to make up first, a Sunnah fast on these days is well-rewarded.",
+          "source": "Jami' at-Tirmidhi 747 (hasan)"
+        },
+        {
+          "id": "ovulation-fiqh-02",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Visiting the sick, checking on the elderly, and reaching out to those who are lonely are forms of worship with no parallel.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "When a Muslim visits his Muslim brother who is ill, he is harvesting the fruits of Paradise until he returns.",
+          "source": "Sahih Muslim 2568"
+        },
+        {
+          "id": "ovulation-fiqh-03",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Every good deed is charity. At peak energy, every act of service counts.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "Every good word is charity, every step you take toward the mosque is charity, and removing harm from the road is charity.",
+          "source": "Sahih al-Bukhari 2891; Sahih Muslim 1009"
+        },
+        {
+          "id": "ovulation-fiqh-04",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "The Prophet ﷺ encouraged women specifically to give charity, and Aisha (RA) gave generously throughout. There is no restriction on how much or to whom — family, strangers, community, causes.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "Allah is grateful for every act of kindness.",
+          "source": "Sahih al-Bukhari 1462; Sahih Muslim 1000"
+        },
+        {
+          "id": "ovulation-seerah-01",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Khadijah bint Khuwaylid (RA) was a woman of business, counsel, and conviction. She was the first to believe in the Prophet ﷺ, funded the early mission of Islam, and remained his strongest support. She modelled what outward, active service to the deen looks like.",
+          "source": "Sahih al-Bukhari 3; Ibn Hisham, As-Sirah an-Nabawiyyah"
+        },
+        {
+          "id": "ovulation-seerah-02",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Asma bint Abi Bakr (RA) carried water and provisions on her head to the Prophet ﷺ and her father while they hid in the cave during the Hijrah — while heavily pregnant. Courage and service in one act, at the most demanding moment of her life.",
+          "source": "Sahih al-Bukhari 3905",
+          "apiEdition": "eng-bukhari",
+          "apiNumber": 3905
+        },
+        {
+          "id": "ovulation-seerah-03",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "guidance": "Khawla bint Tha'laba (RA) went directly to the Prophet ﷺ when her husband wronged her, and Allah revealed the opening verses of Surah Al-Mujadila in response to her plea. Allah heard a woman's voice, and made it revelation. Speaking truth to seek justice is from the Sunnah.",
+          "source": "Quran 58:1; Sunan Abu Dawud 2214; Ibn Hisham"
+        },
+        {
+          "id": "ovulation-seerah-04",
+          "category": "seerah",
+          "evidenceType": "seerah",
+          "guidance": "Rufaydah al-Aslamiyyah (RA) ran a field hospital during the battles of the Prophet ﷺ, tending the wounded and teaching other women medical care. She is considered one of the first nurses in Islamic history — service, skill, and leadership in one person.",
+          "source": "Ibn Sa'd, At-Tabaqat al-Kubra 8/207"
+        },
+        {
+          "id": "ovulation-spiritual-01",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Silat al-rahim — maintaining family ties — is among the most emphasised acts in the Quran and Sunnah. High energy is a good time to make that call or that visit.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "Whoever believes in Allah and the Last Day, let him keep good relations with his kin.",
+          "source": "Sahih al-Bukhari 6138",
+          "apiEdition": "eng-bukhari",
+          "apiNumber": 6138
+        },
+        {
+          "id": "ovulation-spiritual-02",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "hasan",
+          "guidance": "One of the simplest forms of charity, available at any moment, costs nothing, and is recorded.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "A smile in the face of your brother is sadaqah.",
+          "source": "Jami' at-Tirmidhi 1956 (hasan)"
+        },
+        {
+          "id": "ovulation-spiritual-03",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "The lowest branch of iman, and never a small act in the eyes of Allah. Outward acts of service — however simple — are worship.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "Remove harm from the road — it is charity.",
+          "source": "Sahih Muslim 35"
+        },
+        {
+          "id": "ovulation-spiritual-04",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "hasan",
+          "guidance": "Gratitude for wellbeing is its own form of worship, and a high-energy day is an invitation to that gratitude.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "Whoever wakes up physically healthy, at peace in his heart, with food for the day — it is as if the world has been gathered for him.",
+          "source": "Jami' at-Tirmidhi 2346 (hasan)"
+        },
+        {
+          "id": "ovulation-health-01",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Strength, stamina, and coordination peak around ovulation due to rising estrogen. This is a reliable window for demanding physical activity, learning new skills, or tackling tasks requiring full cognitive capacity.",
+          "source": "Evidence-based medical guidance; ACOG"
+        },
+        {
+          "id": "ovulation-health-02",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Omega-3 fatty acids (found in fish, walnuts, and flaxseed) support healthy ovulation and reduce systemic inflammation across the cycle. Including them consistently supports reproductive health in the long run.",
+          "source": "ACOG; evidence-based nutritional guidance"
+        },
+        {
+          "id": "ovulation-health-03",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Warm social connection — meaningful conversation, community, physical presence with people you love — has measurable effects on hormonal health. It is not a luxury. It is medicine, and this phase of the cycle is where it tends to feel most natural.",
+          "source": "Evidence-based medical guidance; Mayo Clinic social health research"
+        }
+      ]
+    },
+    "luteal": {
+      "title": "Slowing down, drawing inward",
+      "body": "Energy gently dips before your next cycle. A time to lighten commitments, reflect, and prepare your heart and home for rest.",
+      "entries": [
+        {
+          "id": "luteal-fiqh-01",
+          "category": "fiqh",
+          "evidenceType": "scholarly",
+          "guidance": "Prepare what you need for your period in advance — supplies, a plan for your qadha fasts, and any unfinished worship commitments. Taking your deen seriously means thinking ahead. This is practical fiqh in action.",
+          "source": "Practical fiqh principle — adapted from women's fiqh literature (Ibn Qudamah, Al-Mughni; Al-Nawawi, Al-Majmu')"
+        },
+        {
+          "id": "luteal-fiqh-02",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "The Prophet ﷺ taught Fatimah (RA) dhikr at bedtime when she came to him exhausted. He said this is better for her than what she asked for. A light practice for a heavy time.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "SubhanAllah 33 times, Alhamdulillah 33 times, Allahu Akbar 34 times.",
+          "source": "Sahih al-Bukhari 5362; Sahih Muslim 2727"
+        },
+        {
+          "id": "luteal-fiqh-03",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "guidance": "Night prayer (tahajjud), even a short two rakat after waking, carries immense reward. In the luteal phase when sleep can be disrupted, these natural waking moments are an opportunity. Adapt your worship to your season.",
+          "source": "Quran 17:79; Sahih al-Bukhari 1120; scholarly guidance"
+        },
+        {
+          "id": "luteal-seerah-01",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Umm Salama (RA) gave the Prophet ﷺ wise counsel at Hudaybiyyah when the companions were hesitant to obey an instruction. Her quiet, thoughtful advice changed the course of events. Reflection in a quiet season can produce the most far-reaching guidance.",
+          "source": "Sahih al-Bukhari 2731–2732"
+        },
+        {
+          "id": "luteal-seerah-02",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Fatimah bint Muhammad ﷺ came to her father exhausted from household labour and asked for a servant. He did not give her a servant — he gave her dhikr. The simplest acts, when the heart is present, carry the most.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "I will guide you to something better than what you asked for.",
+          "source": "Sahih al-Bukhari 5362; Sahih Muslim 2727"
+        },
+        {
+          "id": "luteal-seerah-03",
+          "category": "seerah",
+          "evidenceType": "seerah",
+          "guidance": "Umm Ayman (Barakah, RA) emigrated to Madinah on foot, fasting by day. When she arrived exhausted and parched, it is narrated that water descended for her — a miracle for one of the most beloved people to the Prophet ﷺ. Steadiness in difficulty, step by step, is its own form of greatness.",
+          "source": "Ibn Sa'd, At-Tabaqat al-Kubra; Ibn Hisham, As-Sirah an-Nabawiyyah"
+        },
+        {
+          "id": "luteal-seerah-04",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Aisha (RA) endured the slander (ifk affair) for an entire month without knowing when relief would come, resting her head in her mother's lap, weeping. Her patience in that waiting was not weakness — it was immovable faith. (Surah Al-Nur was revealed in her vindication.)",
+          "source": "Sahih al-Bukhari 4750; Surah Al-Nur 24:11"
+        },
+        {
+          "id": "luteal-spiritual-01",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Increase istighfar — the Prophet ﷺ sought Allah's forgiveness more than seventy times a day despite being forgiven. It is not a sign of failure but of awareness. The luteal season, when the self is more tender, is a good time for this quiet turning.",
+          "source": "Sahih al-Bukhari 6307",
+          "apiEdition": "eng-bukhari",
+          "apiNumber": 6307
+        },
+        {
+          "id": "luteal-spiritual-02",
+          "category": "spiritual",
+          "evidenceType": "quran",
+          "guidance": "The repetition in the Quran signals certainty, not just promise. This season ends; the next begins. Both are from Allah.",
+          "quoteLabel": "Qur'an",
+          "quote": "With difficulty comes ease — indeed with difficulty comes ease.",
+          "source": "Quran 94:5–6"
+        },
+        {
+          "id": "luteal-spiritual-03",
+          "category": "spiritual",
+          "evidenceType": "quran",
+          "guidance": "The luteal phase, when moods can feel heavier, is a particularly good time to make dua. Allah is close to the one who calls.",
+          "quoteLabel": "Qur'an",
+          "quote": "When My servants ask you about Me, I am near — I answer the call of the one who calls Me.",
+          "source": "Quran 2:186"
+        },
+        {
+          "id": "luteal-spiritual-04",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Tiredness is not weakness of faith.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "The strong believer is better and more beloved to Allah than the weak believer, and both contain good. Be eager for what benefits you, seek Allah's help, and do not feel helpless.",
+          "source": "Sahih Muslim 2664"
+        },
+        {
+          "id": "luteal-health-01",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Magnesium-rich foods — nuts, seeds, dark chocolate, leafy greens, and dates — help reduce bloating, breast tenderness, and mood changes associated with the luteal phase. Some clinical studies support supplemental magnesium (200–400 mg/day) for PMS.",
+          "source": "ACOG; Mayo Clinic PMS guidance"
+        },
+        {
+          "id": "luteal-health-02",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Reducing caffeine and refined sugar in the week before your period has been shown to significantly reduce PMS symptoms including mood swings, irritability, and bloating. This is one of the highest-impact dietary adjustments you can make.",
+          "source": "ACOG; evidence-based PMS management guidelines"
+        },
+        {
+          "id": "luteal-health-03",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Regular aerobic exercise — even 20–30 minutes of walking — significantly reduces PMS severity and improves mood across the luteal phase. You may not feel like it; start small and let the movement carry you.",
+          "source": "NHS Women's Health; Cochrane systematic review on exercise and PMS"
+        },
+        {
+          "id": "luteal-health-04",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Progesterone rises in the luteal phase and increases sleep pressure. Prioritise an earlier bedtime and reduce screen exposure in the evening. Good sleep improves serotonin balance and reduces emotional reactivity in the days before your period.",
+          "source": "Evidence-based medical guidance; NHS sleep and hormonal health"
+        },
+        {
+          "id": "luteal-health-05",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Track your symptoms over 2–3 cycles — mood, energy, sleep, and physical changes. Patterns become visible and help distinguish PMS from PMDD (premenstrual dysphoric disorder), which is a recognised medical condition that warrants care. You deserve the right diagnosis.",
+          "source": "ACOG; DSM-5 PMDD criteria; NHS Women's Health"
+        }
+      ]
+    },
+    "unknown": {
+      "title": "Knowledge for every day",
+      "body": "Mark period days on the calendar to unlock phase-specific guidance. Until then, here are reminders rooted in the lives of the women of Islam, women's fiqh, and women's health.",
+      "entries": [
+        {
+          "id": "unknown-seerah-01",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Khadijah bint Khuwaylid (RA) represents conviction, trust, and steadfast support for the Prophet ﷺ.",
+          "quoteLabel": "Reported praise of Khadijah (RA)",
+          "quote": "She believed in me when the people disbelieved; she trusted me when the people called me a liar; she supported me with her wealth when the people withheld.",
+          "source": "Musnad Ahmad 24864 (sahih chain); Sahih al-Bukhari 3818"
+        },
+        {
+          "id": "unknown-fiqh-01",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "The four schools agree that menstruation exempts a woman from salah and from fasting. Missed fasts are made up later; missed prayers are not. This is mercy from Allah, not a deficiency in your worship.",
+          "source": "Sahih Muslim 335; Ibn Qudamah, Al-Mughni 1/305"
+        },
+        {
+          "id": "unknown-seerah-02",
+          "category": "seerah",
+          "evidenceType": "seerah",
+          "guidance": "Aisha (RA) narrated more than 2,200 hadith and was consulted by the senior companions on matters of religion. After the Prophet's ﷺ death, she taught for over forty years. Seek knowledge as she did — it is an act of worship in every state.",
+          "source": "Al-Dhahabi, Siyar A'lam al-Nubala' 2/139"
+        },
+        {
+          "id": "unknown-spiritual-01",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Grief, patience, and motherhood carry immense weight in the sight of Allah.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "Any Muslim woman who has lost three children, they will be a barrier for her from the Fire. Aisha (RA) asked: And two? The Prophet ﷺ said: And two.",
+          "source": "Sahih al-Bukhari 1249; Sahih Muslim 2632"
+        },
+        {
+          "id": "unknown-fiqh-02",
+          "category": "fiqh",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Bleeding outside your usual cycle (istihada) does not exempt you from salah. Perform wudu for each prayer and continue your worship. Aisha (RA) transmitted this ruling from the Prophet ﷺ to Fatimah bint Abi Hubaysh.",
+          "source": "Sahih al-Bukhari 228; Sahih Muslim 333"
+        },
+        {
+          "id": "unknown-health-01",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "A regular cycle is one of the clearest signals of a woman's overall health. Sleep, balanced eating, gentle movement, and stress care all show up in your cycle. Tracking it is a form of stewardship over the body Allah entrusted to you.",
+          "source": "American College of Obstetricians and Gynecologists (ACOG)"
+        },
+        {
+          "id": "unknown-seerah-03",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Umm Sulaym (RA) was praised by the Prophet ﷺ for her patience and intelligence. When her son died, she prepared the meal and waited to tell her husband gently, then sought intimacy with him — after which she told him. When he went to the Prophet ﷺ, he was told of a great reward awaiting them.",
+          "source": "Sahih al-Bukhari 1301; Sahih Muslim 2144"
+        },
+        {
+          "id": "unknown-spiritual-02",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Asma bint Abi Bakr (RA) carried provisions to the Prophet ﷺ and her father in the cave during the Hijrah, despite being heavily pregnant. Service is worship; courage is worship; endurance is worship.",
+          "source": "Sahih al-Bukhari 3905"
+        },
+        {
+          "id": "unknown-fiqh-03",
+          "category": "fiqh",
+          "evidenceType": "scholarly",
+          "guidance": "Women who experience menstrual irregularity — very short, very long, or unpredictable cycles — should document what they observe as best they can. The rulings of menstruation are applied to actual bleeding, not predictions. Track honestly; the fiqh follows the reality.",
+          "source": "Based on principles from Al-Nawawi, Al-Majmu'; Ibn Qudamah, Al-Mughni"
+        },
+        {
+          "id": "unknown-health-02",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "The length of a normal cycle ranges from 21 to 35 days. Period length varies from 2 to 7 days. Both are considered normal across this range. What matters most is consistency within your own pattern — and changes from your pattern are worth noting.",
+          "source": "WHO; ACOG menstrual health guidelines"
+        },
+        {
+          "id": "unknown-seerah-04",
+          "category": "seerah",
+          "evidenceType": "seerah",
+          "guidance": "Zaynab bint Ali (RA), granddaughter of the Prophet ﷺ, delivered a remarkable speech after the tragedy of Karbala — composed, clear, and courageous before an oppressive ruler. Eloquence in truth, even under pressure, is from the inheritance of the women of this ummah.",
+          "source": "Ibn Kathir, Al-Bidaya wa'l-Nihaya; historical sources"
+        },
+        {
+          "id": "unknown-spiritual-03",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Care for other women, support their knowledge, their worship, and their health. Loving goodness for others is part of iman.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "None of you truly believes until he loves for his brother what he loves for himself.",
+          "source": "Sahih al-Bukhari 13; Sahih Muslim 45"
+        }
+      ]
+    }
+  },
+  "lifeStages": {
+    "pregnant": {
+      "title": "During Pregnancy",
+      "body": "Cycle phase predictions are paused during pregnancy. Here is knowledge tailored for this blessed time.",
+      "entries": [
+        {
+          "id": "pregnant-fiqh-01",
+          "category": "fiqh",
+          "evidenceType": "scholarly",
+          "guidance": "A pregnant woman may break her fast in Ramadan if she fears harm to herself or her baby. The majority of scholars hold she must make up the missed days; the Shafi'i and Hanbali schools also require fidya (feeding a poor person per day) when the concern is for the baby only. Consult a scholar for the ruling of your madhab.",
+          "source": "Ibn Qudamah, Al-Mughni 3/37; Nawawi, Al-Majmu' 6/266"
+        },
+        {
+          "id": "pregnant-fiqh-02",
+          "category": "fiqh",
+          "evidenceType": "quran",
+          "guidance": "Salah is not waived during pregnancy — it remains obligatory. If standing is difficult, pray sitting; if sitting is difficult, pray on your side. Scholars have extensively codified these concessions for the ill and the physically burdened.",
+          "quoteLabel": "Qur'an",
+          "quote": "Allah does not burden a soul beyond its capacity.",
+          "source": "Qur'an 2:286; Ibn Qudamah, Al-Mughni 1/700"
+        },
+        {
+          "id": "pregnant-seerah-01",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Asma bint Abi Bakr (RA) was heavily pregnant with Abdullah ibn al-Zubayr during the Hijrah from Makkah to Madinah. She endured that journey on foot and delivered her son in Madinah — the first child born to the Muhajirun there. Endurance amid hardship is an inheritance from the women of this ummah.",
+          "source": "Sahih al-Bukhari 3905; Ibn Hisham, Sirat al-Nabawiyyah"
+        },
+        {
+          "id": "pregnant-seerah-02",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Khadijah bint Khuwaylid (RA) bore children through her marriage to the Prophet ﷺ and was called the best of women by Allah's Messenger ﷺ. She was the first to believe in him and the greatest pillar of his support. Her strength and her motherhood were one and the same.",
+          "source": "Sahih al-Bukhari 3820; Sahih Muslim 2430"
+        },
+        {
+          "id": "pregnant-spiritual-01",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "The Prophet ﷺ was asked who deserves our best companionship. The honour of motherhood is not a sentiment; it is a doctrinal position in Islam. Every difficulty you carry is seen and weighed.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "Your mother.",
+          "source": "Sahih al-Bukhari 5971; Sahih Muslim 2548"
+        },
+        {
+          "id": "pregnant-spiritual-02",
+          "category": "spiritual",
+          "evidenceType": "scholarly",
+          "guidance": "Make du'a in moments of difficulty and in moments of anticipation. The Prophet ﷺ taught his companions to turn to Allah in every state. There are no grand words required — speak to Him as you are, and trust that Al-Lateef, the Subtly Kind, hears what you cannot articulate.",
+          "source": "Nawawi, Al-Adhkar; general du'a principles"
+        },
+        {
+          "id": "pregnant-health-01",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Rest, nourishment, and hydration during pregnancy are not indulgences — they are a form of amanah (trust). Allah has entrusted a life to your care, and caring for your own body is part of honouring that trust. Do not apologise for needing what you need.",
+          "source": "General medical guidance; Islamic principle of amanah"
+        },
+        {
+          "id": "pregnant-health-02",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Gentle movement, where medically advised, supports circulation, mood, and recovery. Attend your medical appointments, ask questions, and advocate for yourself. You are not a passive participant in your care — you are its steward.",
+          "source": "WHO; NHS antenatal guidance"
+        }
+      ]
+    },
+    "postpartum": {
+      "title": "During Nifas",
+      "body": "Cycle phase predictions are paused during nifas. Here is knowledge tailored for this postpartum period.",
+      "entries": [
+        {
+          "id": "postpartum-fiqh-01",
+          "category": "fiqh",
+          "evidenceType": "scholarly",
+          "guidance": "The maximum duration of nifas is 40 days according to the Hanafi, Shafi'i, and Hanbali schools. When bleeding stops before 40 days, perform ghusl and resume salah immediately. If it continues past 40 days, this is istihada — perform ghusl on day 41, resume prayer, and consult a scholar about your madhab's ruling.",
+          "source": "Ibn Qudamah, Al-Mughni 1/392; Nawawi, Al-Majmu' 2/519"
+        },
+        {
+          "id": "postpartum-fiqh-02",
+          "category": "fiqh",
+          "evidenceType": "scholarly",
+          "guidance": "A nursing mother who fears that fasting would harm her milk or her child may break her fast in Ramadan and make up the days later. Whether fidya is additionally required depends on the school of thought; consult a scholar for your madhab's position.",
+          "source": "Based on Shafi'i and Hanbali positions; Nawawi, Al-Majmu' 6/266"
+        },
+        {
+          "id": "postpartum-seerah-01",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Umm Sulaym (RA) exemplified sabr and tawakkul when her child died while her husband was away. She composed herself, broke the news with patience and wisdom, and together they turned to Allah. The Prophet ﷺ made du'a for them and they were later blessed with another child. Their story is a proof that grief and faith are not opposites.",
+          "source": "Sahih al-Bukhari 1301; Sahih Muslim 2144"
+        },
+        {
+          "id": "postpartum-seerah-02",
+          "category": "seerah",
+          "evidenceType": "hadith",
+          "grade": "sahih",
+          "guidance": "Fatimah bint Muhammad (RA) lived with poverty and hardship throughout her married life, yet the Prophet ﷺ called her the greatest of the women of Paradise. She ground grain, carried water, and raised her children. Struggle does not diminish your station in the sight of Allah.",
+          "source": "Sahih al-Bukhari 3623; Sahih Muslim 2449"
+        },
+        {
+          "id": "postpartum-spiritual-01",
+          "category": "spiritual",
+          "evidenceType": "hadith",
+          "guidance": "The honour and risk of bearing life is explicitly acknowledged by Allah's Messenger ﷺ. Your struggle — visible or invisible, spoken or unspoken — is not overlooked.",
+          "quoteLabel": "From the Sunnah",
+          "quote": "A woman who dies in childbirth is a martyr.",
+          "source": "Abu Dawud 3111; Ibn Hibban 3012 (sahih per al-Arnaut)"
+        },
+        {
+          "id": "postpartum-spiritual-02",
+          "category": "spiritual",
+          "evidenceType": "quran",
+          "guidance": "Allah repeats this promise twice in a single passage. This season is not permanent. Ask, and keep asking — even when the words do not come.",
+          "quoteLabel": "Qur'an",
+          "quote": "Verily, with hardship comes ease.",
+          "source": "Qur'an 94:5–6; Tafsir Ibn Kathir"
+        },
+        {
+          "id": "postpartum-health-01",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "The postpartum period is a time of profound physical and emotional change. Rest when you can, stay hydrated, and eat nourishing food. Asking for help — from family, community, or professionals — is an act of wisdom and strength. Islam places great honour on those who care for mothers.",
+          "source": "NHS postnatal guidance; general medical advice"
+        },
+        {
+          "id": "postpartum-health-02",
+          "category": "health",
+          "evidenceType": "medical",
+          "guidance": "Postpartum mood changes are common, real, and not a failure of faith. If you experience persistent sadness, anxiety, or disconnection from yourself or your baby, speak to a healthcare provider. Postpartum depression is a recognised medical condition. Seeking care is part of taking care of the amanah Allah gave you.",
+          "source": "NHS; WHO maternal mental health guidelines"
+        }
+      ]
+    }
+  }
+}

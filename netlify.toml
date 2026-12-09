@@ -30,3 +30,31 @@
     Cache-Control = "public, max-age=31536000, immutable"
     Content-Type = "application/json; charset=utf-8"
     X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/content/guidance/fr/manifest.json"
+  [headers.values]
+    Cache-Control = "public, max-age=300, must-revalidate"
+    Content-Type = "application/json; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/content/guidance/fr/v1/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    Content-Type = "application/json; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/content/guidance/ar/manifest.json"
+  [headers.values]
+    Cache-Control = "public, max-age=300, must-revalidate"
+    Content-Type = "application/json; charset=utf-8"
+    X-Robots-Tag = "noindex"
+
+[[headers]]
+  for = "/content/guidance/ar/v1/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+    Content-Type = "application/json; charset=utf-8"
+    X-Robots-Tag = "noindex"

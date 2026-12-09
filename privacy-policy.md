@@ -6,7 +6,7 @@ Last Updated: November 2026
 
 Thank you for using DAWR.
 
-DAWR is named after the Arabic root that conveys the idea of cycles and recurring patterns. It is designed to help Muslim women privately track their menstrual cycles, fasting, and providing subtle islamic and health guidance throughout the year.
+DAWR is named after the Arabic root that conveys the idea of cycles and recurring patterns. It helps Muslim women privately track their menstrual cycles and fasts, and offers Islamic and health guidance throughout the year.
 
 Privacy is one of the core principles behind DAWR. By default, your information stays on your device. Cloud backup is optional and only happens if you choose to connect your Google account and enable it.
 

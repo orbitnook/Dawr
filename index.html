@@ -4,25 +4,25 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>DAWR | Muslim Cycle, Fasting &amp; Qadha Tracker</title>
-    <meta name="description" content="DAWR is a private period and cycle tracker for Muslim women, bringing fasting, Ramadan qadha, Hijri dates, pregnancy, postpartum and faith-aware guidance together." />
+    <meta name="description" content="Private cycle, fasting and Qadha tracking with Hijri dates, Daily Notes and faith-aware Guidance. Available in English, French and Arabic." />
     <meta name="robots" content="index, follow" />
     <meta name="theme-color" content="#0b513f" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="DAWR" />
     <meta property="og:title" content="DAWR | Muslim Cycle, Fasting &amp; Qadha Tracker" />
-    <meta property="og:description" content="Cycle tracking, fasting, qadha, Hijri dates and faith-aware guidance in one calm, private app for Muslim women." />
+    <meta property="og:description" content="Private cycle, fasting and Qadha tracking with Hijri dates, Daily Notes and faith-aware Guidance. Available in English, French and Arabic." />
     <!-- PRIMARY_ORIGIN: https://dawrapp.netlify.app/ -->
     <link rel="canonical" href="https://dawrapp.netlify.app/" />
     <meta property="og:url" content="https://dawrapp.netlify.app/" />
     <meta property="og:image" content="https://dawrapp.netlify.app/assets/social-preview.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="DAWR, your cycle and worship in one place" />
+    <meta property="og:image:alt" content="DAWR social preview with the Android Home screen and three app languages" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="DAWR | Muslim Cycle, Fasting &amp; Qadha Tracker" />
-    <meta name="twitter:description" content="A private cycle, fasting and qadha tracker built for Muslim women." />
+    <meta name="twitter:description" content="Private cycle, fasting and Qadha tracking with Hijri dates, Daily Notes and faith-aware Guidance. Available in English, French and Arabic." />
     <meta name="twitter:image" content="https://dawrapp.netlify.app/assets/social-preview.png" />
-    <meta name="twitter:image:alt" content="DAWR, your cycle and worship in one place" />
+    <meta name="twitter:image:alt" content="DAWR social preview with the Android Home screen and three app languages" />
     <link rel="icon" type="image/png" href="assets/icon.png" />
     <link rel="apple-touch-icon" href="assets/icon.png" />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="sitemap.xml" />
@@ -87,9 +87,10 @@
       .privacy-note::before { width: 10px; height: 10px; flex: 0 0 10px; border-radius: 50%; background: var(--emerald); box-shadow: 0 0 0 5px rgba(11, 96, 72, 0.1); content: ""; }
       .hero-visual { position: relative; width: 100%; min-height: 760px; display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 330px) minmax(0, 1fr); grid-template-rows: repeat(3, 1fr); align-items: center; justify-self: end; }
       .hero-halo { position: absolute; width: min(520px, 86vw); aspect-ratio: 1; border-radius: 48% 52% 60% 40%; background: linear-gradient(145deg, rgba(11, 96, 72, 0.16), rgba(189, 139, 50, 0.15)); transform: rotate(-9deg); }
-      .phone { position: relative; z-index: 2; grid-column: 2; grid-row: 1 / 4; width: min(330px, 78vw); aspect-ratio: 6 / 13; overflow: hidden; margin: 0; border: 9px solid #143229; border-radius: 48px; background: #f8f9f4; box-shadow: var(--shadow-deep); }
+      .phone { position: relative; z-index: 2; grid-column: 2; grid-row: 1 / 4; width: min(330px, 78vw); overflow: hidden; margin: 0; border: 9px solid #143229; border-radius: 48px; background: #f8f9f4; box-shadow: var(--shadow-deep); }
       .phone::after { position: absolute; inset: 0; border: 1px solid rgba(255,255,255,0.5); border-radius: 38px; pointer-events: none; content: ""; }
-      .phone img { width: 100%; height: 100%; object-fit: cover; }
+      .phone img { display: block; width: 100%; height: auto; }
+      .language-note { margin: 17px 0 0; color: var(--forest); font-weight: 800; }
       .float-chip { position: relative; z-index: 3; width: min(150px, 100%); padding: 11px 13px; border: 1px solid rgba(255,255,255,0.8); border-radius: 16px; background: rgba(255, 254, 251, 0.94); color: var(--forest); font-size: 0.78rem; font-weight: 800; line-height: 1.45; box-shadow: var(--shadow-soft); backdrop-filter: blur(12px); }
       .float-chip.one { grid-column: 1; grid-row: 1; align-self: end; justify-self: end; transform: translate(10px, 18px); }
       .float-chip.two { grid-column: 3; grid-row: 3; align-self: start; justify-self: start; transform: translate(-10px, -18px); }
@@ -117,38 +118,21 @@
       .product-stage.rose { background: linear-gradient(145deg, var(--rose), #fffaf5); }
       .product-stage.blue { background: linear-gradient(145deg, var(--blue-soft), #f9fbf7); }
       .ui-panel { position: absolute; overflow: hidden; margin: 0; border: 1px solid rgba(9, 67, 51, 0.12); border-radius: 26px; background: #fbfcf8; box-shadow: var(--shadow-soft); }
-      .ui-panel img { width: 100%; height: 100%; object-fit: cover; }
-      .calendar-main { inset: 3% 14%; }
-      .calendar-main img { object-position: center top; }
-      .qadha-main { inset: 7% 7% 12% 12%; }
-      .qadha-main img { object-position: center 90%; }
-      .quote-float { position: absolute; z-index: 3; right: -3%; bottom: 5%; width: min(320px, 62%); margin: 0; padding: 20px 22px; border-radius: 20px; background: var(--forest); color: #fff; box-shadow: var(--shadow-deep); font-size: 0.94rem; line-height: 1.5; }
-      .quote-float cite { display: block; margin-top: 10px; color: #b9ccc4; font-size: 0.78rem; font-style: normal; font-weight: 750; }
-      .life-main { inset: 6% 7% 7% 14%; }
-      .life-main img { object-position: center 84%; }
-      .life-context { width: 44%; height: 42%; left: 3%; top: 7%; }
-      .life-context img { object-position: center 18%; }
+      .capture-grid { min-height: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: clamp(10px, 2vw, 20px); padding: clamp(12px, 3vw, 28px); }
+      .capture-grid .ui-panel { position: static; min-width: 0; }
+      .capture-grid img { display: block; width: 100%; height: auto; }
+      .capture-grid figcaption { padding: 8px 5px; color: var(--forest); text-align: center; font-size: 0.82rem; font-weight: 750; overflow-wrap: anywhere; }
+      .capture-grid.single { grid-template-columns: minmax(0, 300px); justify-content: center; }
+      .capture-grid.trio, .capture-grid.language-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .language-grid { max-width: 880px; margin: 0 auto; }
       .life-stage-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 30px; }
       .life-stage-card, .privacy-principle { padding: 18px; border: 1px solid var(--line); border-radius: 18px; background: rgba(255,255,255,0.7); }
       .life-stage-card p, .privacy-principle p { margin-bottom: 0; color: var(--muted); font-size: 0.91rem; }
-      .guidance-main { inset: 5% 23% 9% 4%; }
-      .guidance-main img { object-position: center 28%; }
-      .guidance-fast { width: 45%; height: 47%; right: 2%; top: 8%; transform: rotate(2.5deg); }
-      .guidance-fast img { object-position: center 33%; }
-      .guidance-worship { width: 44%; height: 40%; right: 5%; bottom: 4%; transform: rotate(-2deg); }
-      .guidance-worship img { object-position: center 30%; }
       .guidance-note { margin-top: 28px; padding: 20px 22px; border-left: 4px solid var(--gold); background: #fff7e5; color: #5e5035; }
       .guidance-note p { margin-bottom: 0; }
       .privacy-section { background: var(--sage); }
       .privacy-principles { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-top: 28px; }
       .privacy-principle { border-color: rgba(11, 96, 72, 0.14); }
-      .privacy-main { inset: 5% 24% 8% 4%; }
-      .privacy-main img { object-position: center bottom; }
-      .privacy-context { width: 49%; height: 54%; right: 2%; top: 7%; transform: rotate(2deg); }
-      .privacy-context img { object-position: center 31%; }
-      .privacy-trust-card { position: absolute; right: 4%; bottom: 4%; z-index: 3; width: 48%; padding: 20px; border-radius: 20px; background: var(--forest); color: #fff; box-shadow: var(--shadow-deep); }
-      .privacy-trust-card strong { display: block; margin-bottom: 5px; }
-      .privacy-trust-card span { color: #c5d4ce; font-size: 0.86rem; }
       .text-link { display: inline-flex; margin-top: 24px; color: var(--emerald); font-weight: 800; text-underline-offset: 4px; }
       .testimonials { background: #f7eaeb; }
       .testimonial-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 16px; }
@@ -197,7 +181,7 @@
       @media (max-width: 980px) {
         .story-grid { grid-template-columns: 1fr; }
         .story-section.reverse .story-copy, .story-section.reverse .product-stage { order: initial; }
-        .product-stage { min-height: 620px; }
+        .story-grid .capture-grid { width: min(100%, 640px); justify-self: center; }
         .quote-card { grid-column: span 6; }
         .quote-card.featured { grid-column: span 12; }
         .quote-card.wide, .quote-card.narrow { grid-column: span 6; }
@@ -229,16 +213,9 @@
         .float-chip.one, .float-chip.two { align-self: center; transform: none; }
         .product-stage { min-height: 500px; border-radius: 28px; }
         .ui-panel { border-radius: 20px; }
-        .qadha-main { inset: 5% 4% 11% 5%; }
-        .quote-float { right: 2%; bottom: 2%; width: 76%; padding: 16px; font-size: 0.82rem; }
-        .life-main { inset: 4% 3% 4% 10%; }
-        .life-context { width: 47%; height: 38%; left: 1%; }
-        .guidance-main { inset: 4% 17% 7% 2%; }
-        .guidance-fast { width: 50%; height: 42%; }
-        .guidance-worship { width: 49%; height: 38%; right: 2%; }
-        .privacy-main { inset: 4% 17% 6% 2%; }
-        .privacy-context { width: 52%; height: 44%; right: 1%; }
-        .privacy-trust-card { right: 2%; bottom: 2%; width: 62%; padding: 16px; }
+        .product-stage.capture-grid { min-height: 0; }
+        .capture-grid.trio { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+        .capture-grid.trio > :first-child { grid-column: 1 / -1; width: min(100%, 260px); justify-self: center; }
         .testimonial-grid { grid-template-columns: 1fr; }
         .quote-card, .quote-card.featured, .quote-card.wide, .quote-card.narrow { grid-column: 1; min-height: auto; }
         .footer-contact[data-open] { flex: 1 1 100%; align-items: flex-start; flex-direction: column; }
@@ -267,7 +244,8 @@
             <div class="hero-copy-block">
               <p class="eyebrow">For Muslim women</p>
               <h1 id="hero-title">Your cycle and worship, in one place.</h1>
-              <p class="hero-copy">DAWR brings menstrual cycle tracking, obligatory and voluntary fasts, qadha, Hijri dates and faith-aware guidance into one calm companion.</p>
+              <p class="hero-copy">Track your cycle, fasts and Ramadan Qadha alongside Hijri dates. Keep private Daily Notes and explore faith-aware Guidance as your cycle or life stage changes.</p>
+              <p class="language-note">Available in English, <span lang="fr">Français</span> and <bdi lang="ar" dir="rtl">العربية</bdi>.</p>
               <div class="store-actions" aria-label="Download DAWR">
                 <a class="store-button" href="https://apps.apple.com/app/id6804812351" target="_blank" rel="noopener noreferrer" aria-label="Download DAWR on the Apple App Store"><img class="store-icon" src="assets/apple-store.png" width="29" height="29" alt="" /><span class="store-copy"><small>Download on the</small><strong>App Store</strong></span></a>
                 <a class="store-button" href="https://play.google.com/store/apps/details?id=com.dawr.hijricycletracker" target="_blank" rel="noopener noreferrer" aria-label="Get DAWR on Google Play"><img class="store-icon" src="assets/google-play.png" width="29" height="29" alt="" /><span class="store-copy"><small>Get it on</small><strong>Google Play</strong></span></a>
@@ -277,7 +255,7 @@
             <div class="hero-visual">
               <div class="hero-halo" aria-hidden="true"></div>
               <div class="float-chip one" aria-hidden="true">Hijri and Gregorian context</div>
-              <figure class="phone"><img src="assets/screenshots/current/home.webp?v=original-20260923" srcset="assets/screenshots/current/home.webp?v=original-20260923 540w, assets/screenshots/current/home@2x.webp?v=original-20260923 1080w" sizes="(max-width: 360px) 78vw, (max-width: 600px) 271px, 312px" width="540" height="1170" alt="DAWR Home screen showing cycle context, a fasting reminder and the September calendar" fetchpriority="high" decoding="async" /></figure>
+              <figure class="phone"><img src="assets/screenshots/current/home-en.webp" width="709" height="1536" alt="DAWR Home showing cycle status, a fasting reminder, the calendar and four navigation tabs" fetchpriority="high" decoding="async" /></figure>
               <div class="float-chip two" aria-hidden="true">Cycle, fasting and qadha</div>
             </div>
           </div>
@@ -296,42 +274,94 @@
         </section>
 
         <div id="features">
-          <section class="story-section" aria-labelledby="calendar-title">
+          <section id="calendar" class="story-section" aria-labelledby="calendar-title">
             <div class="container story-grid">
-              <div class="story-copy"><p class="eyebrow">Plan with one calendar</p><h2 id="calendar-title">See the month as one connected picture.</h2><p class="lede">Record what happened, understand what may be ahead and plan with cycle, worship, Gregorian and Hijri context in view.</p><ul class="story-list"><li>Logged period and fasting days stay visible together.</li><li>Future periods and ovulation are clearly presented as estimates, not medical certainty.</li><li>Hijri dates and relevant voluntary fasting context sit alongside the month you already use.</li></ul></div>
-              <div class="product-stage" aria-label="Complete DAWR calendar interface preview">
-                <figure class="ui-panel calendar-main"><img src="assets/screenshots/current/calendar-qadha.webp?v=original-20260923" srcset="assets/screenshots/current/calendar-qadha.webp?v=original-20260923 540w, assets/screenshots/current/calendar-qadha@2x.webp?v=original-20260923 1080w" sizes="(max-width: 600px) 90vw, (max-width: 1100px) 78vw, 480px" width="540" height="1170" alt="DAWR monthly calendar showing logged period days, an estimated ovulation day and outlined predicted period dates" loading="lazy" decoding="async" /></figure>
+              <div class="story-copy">
+                <p class="eyebrow">Cycle, fasting and Qadha</p>
+                <h2 id="calendar-title">See the month as one connected picture.</h2>
+                <p class="lede">See logged periods and fasts alongside Gregorian and Hijri dates, with context for upcoming voluntary fasts.</p>
+                <ul class="story-list">
+                  <li>See estimated period and ovulation dates alongside the days you’ve logged.</li>
+                  <li>Record missed Ramadan fasts and completed make-up fasts in the Qadha tracker.</li>
+                  <li>Adjust manual Qadha totals while keeping your logged fasts.</li>
+                </ul>
+              </div>
+              <div class="product-stage capture-grid single">
+                <figure class="ui-panel"><img src="assets/screenshots/current/calendar-qadha-en.webp" width="709" height="1536" alt="Monthly calendar with Hijri dates and an expanded Qadha tracker showing missed and made-up fasts" loading="lazy" decoding="async" /></figure>
               </div>
             </div>
           </section>
 
-          <section class="story-section tint reverse" aria-labelledby="qadha-title">
+          <section id="notes" class="story-section tint reverse" aria-labelledby="notes-title">
             <div class="container story-grid">
-              <div class="story-copy"><p class="eyebrow">Fasting and qadha</p><h2 id="qadha-title">Keep missed fasts out of loose notes.</h2><p class="lede">Period and fasting records belong in the same picture. DAWR helps you remember what is owed and record what has been made up, without losing the day-by-day context.</p><ul class="story-list"><li>Track missed Ramadan fasts.</li><li>Record completed make-up fasts.</li><li>See relevant voluntary and Sunnah fasting context.</li></ul></div>
-              <div class="product-stage rose" aria-label="Cropped DAWR qadha tracking interface">
-                <figure class="ui-panel qadha-main"><img src="assets/screenshots/current/calendar-qadha.webp?v=original-20260923" srcset="assets/screenshots/current/calendar-qadha.webp?v=original-20260923 540w, assets/screenshots/current/calendar-qadha@2x.webp?v=original-20260923 1080w" sizes="(max-width: 600px) 90vw, (max-width: 1100px) 78vw, 480px" width="540" height="1170" alt="DAWR calendar and expanded qadha tracker for Ramadan fasts" loading="lazy" decoding="async" /></figure>
-                <blockquote class="quote-float">“Our Ramadan calendar stayed on the fridge for months because my missed fasts were still written on it.”<cite>Anonymous DAWR user</cite></blockquote>
+              <div class="story-copy">
+                <p class="eyebrow">Daily Notes</p>
+                <h2 id="notes-title">A private place for the details of each day.</h2>
+                <p class="lede">Record how you feel, select experience tags or write a note in your own words.</p>
+                <ul class="story-list">
+                  <li>Add a note for today or an earlier date from Notes or the calendar.</li>
+                  <li>Revisit saved entries in the Notes tab, grouped by month.</li>
+                  <li>Notes stay on your device by default and are included in backups you choose to make.</li>
+                </ul>
+              </div>
+              <div class="product-stage capture-grid single">
+                <figure class="ui-panel"><img src="assets/screenshots/current/note-editor-en.webp" width="709" height="1536" alt="Daily Note editor with feeling choices, experience tags and a blank text field" loading="lazy" decoding="async" /></figure>
               </div>
             </div>
           </section>
 
-          <section class="story-section" aria-labelledby="life-stage-title">
+          <section id="life-stage" class="story-section" aria-labelledby="life-stage-title">
             <div class="container story-grid">
-              <div class="story-copy"><p class="eyebrow">Life stages</p><h2 id="life-stage-title">Tracking that changes when life does.</h2><p class="lede">Choose the life stage that fits now. DAWR adapts its cycle prediction behavior calmly, while leaving you in control of what you record.</p><div class="life-stage-grid"><article class="life-stage-card"><h3>Regular cycle</h3><p>Log periods and build a clearer cycle history.</p></article><article class="life-stage-card"><h3>Pregnancy</h3><p>Pause ordinary cycle predictions when you choose.</p></article><article class="life-stage-card"><h3>Postpartum / nifas</h3><p>Keep postpartum records distinct from regular periods.</p></article></div></div>
-              <div class="product-stage rose" aria-label="Cropped DAWR life-stage selection interface">
-                <figure class="ui-panel life-main"><img src="assets/screenshots/current/life-stage.webp?v=original-20260923" srcset="assets/screenshots/current/life-stage.webp?v=original-20260923 540w, assets/screenshots/current/life-stage@2x.webp?v=original-20260923 1080w" sizes="(max-width: 600px) 90vw, (max-width: 1100px) 78vw, 480px" width="540" height="1170" alt="DAWR life-stage selector with Regular cycle, Pregnancy and Postpartum or nifas choices" loading="lazy" decoding="async" /></figure>
-                <figure class="ui-panel life-context" aria-hidden="true"><img src="assets/screenshots/current/home.webp?v=original-20260923" srcset="assets/screenshots/current/home.webp?v=original-20260923 540w, assets/screenshots/current/home@2x.webp?v=original-20260923 1080w" sizes="(max-width: 600px) 90vw, (max-width: 1100px) 78vw, 480px" width="540" height="1170" alt="" loading="lazy" decoding="async" /></figure>
+              <div class="story-copy">
+                <p class="eyebrow">Life stages</p>
+                <h2 id="life-stage-title">Tracking that changes when life does.</h2>
+                <p class="lede">Choose the life stage that fits now. DAWR adjusts what you can log and when it shows cycle predictions.</p>
+                <div class="life-stage-grid">
+                  <article class="life-stage-card"><h3>Regular cycle</h3><p>Log periods, build your history and see cycle estimates.</p></article>
+                  <article class="life-stage-card"><h3>Pregnancy</h3><p>Cycle predictions pause, and fasting-day logging remains available.</p></article>
+                  <article class="life-stage-card"><h3>Postpartum / nifas</h3><p>Log nifas separately from regular periods while cycle predictions are paused.</p></article>
+                </div>
+              </div>
+              <div class="product-stage capture-grid rose trio">
+                <figure class="ui-panel"><img src="assets/screenshots/current/life-stage-en.webp" width="709" height="1536" alt="Life stage selector with Regular cycle, Pregnancy and Postpartum / nifas options" loading="lazy" decoding="async" /><figcaption>Life stage selector</figcaption></figure>
+                <figure class="ui-panel"><img src="assets/screenshots/current/pregnancy-en.webp" width="709" height="1536" alt="Pregnancy mode showing paused cycle predictions" loading="lazy" decoding="async" /><figcaption>Pregnancy</figcaption></figure>
+                <figure class="ui-panel"><img src="assets/screenshots/current/postpartum-en.webp" width="709" height="1536" alt="Postpartum mode with a Nifas day counter and a Mark nifas action" loading="lazy" decoding="async" /><figcaption>Postpartum / nifas</figcaption></figure>
               </div>
             </div>
           </section>
 
-          <section class="story-section blue reverse" aria-labelledby="guidance-title">
+          <section id="guidance" class="story-section blue reverse" aria-labelledby="guidance-title">
             <div class="container story-grid">
-              <div class="story-copy"><p class="eyebrow">Faith-aware guidance</p><h2 id="guidance-title">Context you can check, not conclusions made for you.</h2><p class="lede">DAWR brings relevant guidance, worship reminders and visible source references closer to the records that give them context.</p><ul class="story-list"><li>Explore cycle, fasting, worship and wellbeing topics.</li><li>See sources and references within the guidance experience.</li><li>Keep educational guidance separate from your recorded facts.</li></ul><div class="guidance-note"><p>DAWR offers supportive guidance. It does not replace qualified medical care or personal consultation with a trusted scholar.</p></div></div>
-              <div class="product-stage blue" aria-label="Cropped DAWR guidance interface showing general, fasting and worship content">
-                <figure class="ui-panel guidance-main"><img src="assets/screenshots/current/guidance-overview.webp?v=original-20260923" srcset="assets/screenshots/current/guidance-overview.webp?v=original-20260923 540w, assets/screenshots/current/guidance-overview@2x.webp?v=original-20260923 1080w" sizes="(max-width: 600px) 90vw, (max-width: 1100px) 78vw, 480px" width="540" height="1170" alt="DAWR Guidance overview with cycle-aware educational cards and references" loading="lazy" decoding="async" /></figure>
-                <figure class="ui-panel guidance-fast"><img src="assets/screenshots/current/guidance-fasting.webp?v=original-20260923" srcset="assets/screenshots/current/guidance-fasting.webp?v=original-20260923 540w, assets/screenshots/current/guidance-fasting@2x.webp?v=original-20260923 1080w" sizes="(max-width: 600px) 90vw, (max-width: 1100px) 78vw, 480px" width="540" height="1170" alt="DAWR fasting guidance with referenced voluntary fasting occasions" loading="lazy" decoding="async" /></figure>
-                <figure class="ui-panel guidance-worship"><img src="assets/screenshots/current/guidance-worship.webp?v=original-20260923" srcset="assets/screenshots/current/guidance-worship.webp?v=original-20260923 540w, assets/screenshots/current/guidance-worship@2x.webp?v=original-20260923 1080w" sizes="(max-width: 600px) 90vw, (max-width: 1100px) 78vw, 480px" width="540" height="1170" alt="DAWR worship guidance with source references" loading="lazy" decoding="async" /></figure>
+              <div class="story-copy">
+                <p class="eyebrow">Faith-aware Guidance</p>
+                <h2 id="guidance-title">Context you can check, not conclusions made for you.</h2>
+                <p class="lede">Start with an introduction that reflects your estimated cycle phase or selected life stage. You can explore Guidance before you log a cycle, too.</p>
+                <ul class="story-list">
+                  <li>Filter Islamic, spiritual and health guidance by Fiqh, Seerah, Spiritual, Health, Fasting or Worship.</li>
+                  <li>Read references alongside the relevant entries.</li>
+                  <li>Read Guidance in English, French or Arabic. DAWR labels entries that fall back to English.</li>
+                </ul>
+                <div class="guidance-note"><p>DAWR offers educational guidance. It does not replace qualified medical care or personal consultation with a trusted scholar.</p></div>
+              </div>
+              <div class="product-stage capture-grid blue trio">
+                <figure class="ui-panel"><img src="assets/screenshots/current/guidance-overview-en.webp" width="709" height="1536" alt="Guidance overview with a cycle-phase introduction, filters and referenced entries" loading="lazy" decoding="async" /><figcaption>Overview</figcaption></figure>
+                <figure class="ui-panel"><img src="assets/screenshots/current/guidance-fasting-en.webp" width="709" height="1536" alt="Fasting Guidance with references for voluntary fasts" loading="lazy" decoding="async" /><figcaption>Fasting</figcaption></figure>
+                <figure class="ui-panel"><img src="assets/screenshots/current/guidance-worship-en.webp" width="709" height="1536" alt="Worship Guidance with visible references" loading="lazy" decoding="async" /><figcaption>Worship</figcaption></figure>
+              </div>
+            </div>
+          </section>
+
+          <section id="languages" class="story-section" aria-labelledby="languages-title">
+            <div class="container">
+              <div class="section-heading center">
+                <p class="eyebrow">App languages</p>
+                <h2 id="languages-title">Use DAWR in your language.</h2>
+                <p class="lede">The app is available in English, <span lang="fr">Français</span> and <bdi lang="ar" dir="rtl">العربية</bdi>. Arabic uses right-to-left navigation and calendar layout. This website is in English.</p>
+              </div>
+              <div class="product-stage capture-grid language-grid">
+                <figure class="ui-panel"><img src="assets/screenshots/current/home-en.webp" width="709" height="1536" alt="DAWR Home showing cycle status, a fasting reminder, the calendar and four navigation tabs" loading="lazy" decoding="async" /><figcaption>English</figcaption></figure>
+                <figure class="ui-panel"><img src="assets/screenshots/current/home-fr.webp" width="709" height="1536" alt="DAWR Home with French labels and dates" loading="lazy" decoding="async" /><figcaption><span lang="fr">Français</span></figcaption></figure>
+                <figure class="ui-panel"><img src="assets/screenshots/current/home-ar.webp" width="709" height="1536" alt="DAWR Home with Arabic dates and right-to-left calendar and navigation" loading="lazy" decoding="async" /><figcaption><bdi lang="ar" dir="rtl">العربية</bdi></figcaption></figure>
               </div>
             </div>
           </section>
@@ -339,15 +369,24 @@
 
         <section id="privacy" class="privacy-section" aria-labelledby="privacy-title">
           <div class="container story-grid">
-            <div class="story-copy"><p class="eyebrow">Privacy by design</p><h2 id="privacy-title">Personal records stay personal by default.</h2><p class="lede">Core tracking is local-first and does not require a DAWR account. Backup is optional, so you choose when and how to protect a copy of your records.</p><div class="privacy-principles"><article class="privacy-principle"><h3>Local-first</h3><p>Core tracking data starts on your device.</p></article><article class="privacy-principle"><h3>No required account</h3><p>Use the core tracker without creating a DAWR account.</p></article><article class="privacy-principle"><h3>Optional cloud backup</h3><p>Connect Google Drive only if you choose to use it.</p></article><article class="privacy-principle"><h3>Portable records</h3><p>Manual export and restore keep another option in your hands.</p></article></div><a class="text-link" href="privacy.html">Read the full Privacy Policy</a></div>
-            <div class="product-stage" aria-label="Cropped DAWR settings, backup and data controls">
-              <figure class="ui-panel privacy-main"><img src="assets/screenshots/current/settings-backup-data.webp?v=original-20260923" srcset="assets/screenshots/current/settings-backup-data.webp?v=original-20260923 540w, assets/screenshots/current/settings-backup-data@2x.webp?v=original-20260923 1080w" sizes="(max-width: 600px) 90vw, (max-width: 1100px) 78vw, 480px" width="540" height="1170" alt="DAWR local data controls showing on-device records, manual export and restore" loading="lazy" decoding="async" /></figure>
-              <figure class="ui-panel privacy-context"><img src="assets/screenshots/current/google-drive-backup.webp?v=original-20260923" srcset="assets/screenshots/current/google-drive-backup.webp?v=original-20260923 540w, assets/screenshots/current/google-drive-backup@2x.webp?v=original-20260923 1080w" sizes="(max-width: 600px) 90vw, (max-width: 1100px) 78vw, 480px" width="540" height="1170" alt="DAWR optional backup screen with Google Drive and local backup choices" loading="lazy" decoding="async" /></figure>
-              <div class="privacy-trust-card"><strong>Your choice, at every step.</strong><span>Track locally. Add backup only when it suits you.</span></div>
+            <div class="story-copy">
+              <p class="eyebrow">Privacy by design</p>
+              <h2 id="privacy-title">Personal records stay personal by default.</h2>
+              <p class="lede">Your tracking records and Daily Notes are stored on your device by default. You choose whether to make a backup.</p>
+              <div class="privacy-principles">
+                <article class="privacy-principle"><h3>Local-first</h3><p>Log cycles, fasts and Daily Notes on your device.</p></article>
+                <article class="privacy-principle"><h3>No DAWR account required</h3><p>Start tracking without signing up.</p></article>
+                <article class="privacy-principle"><h3>Optional cloud backup</h3><p>Connect Google Drive if you want a cloud copy of your records, including Notes.</p></article>
+                <article class="privacy-principle"><h3>Portable records</h3><p>Save a manual backup file or restore your records from one.</p></article>
+              </div>
+              <a class="text-link" href="privacy.html">Read the full Privacy Policy</a>
+            </div>
+            <div class="product-stage capture-grid">
+              <figure class="ui-panel"><img src="assets/screenshots/current/settings-en.webp" width="709" height="1536" alt="Settings with Backup and restore and Your data controls" loading="lazy" decoding="async" /><figcaption>Data and privacy settings</figcaption></figure>
+              <figure class="ui-panel"><img src="assets/screenshots/current/onboarding-backup-en.webp" width="709" height="1536" alt="Backup setup with options to connect Google Drive, skip or restore from a file" loading="lazy" decoding="async" /><figcaption>Optional backup setup</figcaption></figure>
             </div>
           </div>
         </section>
-
         <section id="stories" class="testimonials" aria-labelledby="stories-title">
           <div class="container">
             <div class="section-heading"><p class="eyebrow">From the DAWR community</p><h2 id="stories-title">The need was already there.</h2><p class="lede">Early users told us what it meant to have cycle tracking, fasting context and privacy considered together.</p></div>
@@ -366,11 +405,15 @@
           <div class="container">
             <div class="section-heading center"><p class="eyebrow">FAQ</p><h2 id="faq-title">A few helpful answers.</h2></div>
             <div class="faq-list">
-              <details><summary>Do I need an account?</summary><p>No. Core tracking works without a DAWR account. An external provider account is only needed if you choose its optional backup service.</p></details>
-              <details><summary>Where is my data stored?</summary><p>Core tracking data is stored locally on your device. Optional backups are created only when you choose a backup method.</p></details>
-              <details><summary>Can I track missed Ramadan fasts?</summary><p>Yes. You can record missed Ramadan fasts and the make-up fasts you complete.</p></details>
-              <details><summary>Does DAWR support pregnancy and postpartum?</summary><p>Yes. You can select pregnancy or postpartum / nifas so cycle prediction behavior reflects that life stage.</p></details>
-              <details><summary>Is the guidance medical or scholarly advice?</summary><p>No. DAWR is a personal tracking and educational tool. It does not diagnose, treat, issue personal religious rulings or replace qualified care and consultation.</p></details>
+              <details><summary>Which languages does DAWR support?</summary><p>The app is available in English, French and Arabic. Choose a language during first-time setup or change it later in Settings → Language. Arabic uses a right-to-left layout.</p></details>
+              <details><summary>What are Daily Notes?</summary><p>Record a feeling, add experience tags or write a note for today or an earlier date. Open the Notes tab to revisit saved entries by month.</p></details>
+              <details><summary>Where are my records and Notes stored?</summary><p>DAWR stores them on your device by default. Daily Notes are part of your tracker data and are included if you create a manual backup file or use optional Google Drive backup.</p></details>
+              <details><summary>Do I need an account?</summary><p>Core tracking works without a DAWR account. A Google account is needed if you choose Google Drive backup.</p></details>
+              <details><summary>Does DAWR work offline?</summary><p>Cycle and fasting tracking, Daily Notes and the Guidance bundled with the app work offline. Google Drive backup and online content updates require a connection.</p></details>
+              <details><summary>Can I track missed Ramadan fasts?</summary><p>Yes. The Qadha tracker records missed Ramadan fasts and the make-up fasts you complete.</p></details>
+              <details><summary>Does DAWR support pregnancy and postpartum?</summary><p>Yes. Both modes pause regular cycle predictions. Postpartum mode also lets you log nifas separately.</p></details>
+              <details><summary>How does Guidance choose what to show?</summary><p>Introductions use your estimated cycle phase or selected life stage when available. You can browse by topic, and DAWR labels entries that fall back to English.</p></details>
+              <details><summary>Is Guidance medical or scholarly advice?</summary><p>DAWR provides educational information. It does not diagnose, treat, issue personal religious rulings or replace qualified care or consultation with a trusted scholar.</p></details>
             </div>
           </div>
         </section>
@@ -379,7 +422,7 @@
           <div class="container">
             <p class="eyebrow">Available now</p><h2 id="download-title">Ready to bring your cycle and worship into one place?</h2><p>Download DAWR for yourself, or share it with a Muslim woman who would value private, faith-aware tracking.</p>
             <div class="store-actions" aria-label="Download DAWR">
-              <a class="store-button" href="https://apps.apple.com/us/app/dawr-cycle-fasting/id6804812351" target="_blank" rel="noopener noreferrer" aria-label="Download DAWR on the Apple App Store"><img class="store-icon" src="assets/apple-store.png" width="29" height="29" alt="" /><span class="store-copy"><small>Download on the</small><strong>App Store</strong></span></a>
+              <a class="store-button" href="https://apps.apple.com/app/id6804812351" target="_blank" rel="noopener noreferrer" aria-label="Download DAWR on the Apple App Store"><img class="store-icon" src="assets/apple-store.png" width="29" height="29" alt="" /><span class="store-copy"><small>Download on the</small><strong>App Store</strong></span></a>
               <a class="store-button" href="https://play.google.com/store/apps/details?id=com.dawr.hijricycletracker" target="_blank" rel="noopener noreferrer" aria-label="Get DAWR on Google Play"><img class="store-icon" src="assets/google-play.png" width="29" height="29" alt="" /><span class="store-copy"><small>Get it on</small><strong>Google Play</strong></span></a>
             </div>
           </div>
@@ -387,7 +430,7 @@
       </main>
 
       <footer class="site-footer">
-        <div class="container footer-row"><span class="footer-brand">DAWR</span><div class="footer-links" aria-label="Footer navigation"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://apps.apple.com/us/app/dawr-cycle-fasting/id6804812351" target="_blank" rel="noopener noreferrer">App Store</a><a href="https://play.google.com/store/apps/details?id=com.dawr.hijricycletracker" target="_blank" rel="noopener noreferrer">Google Play</a><div class="footer-contact" data-contact-menu><button class="footer-contact-toggle" type="button" aria-expanded="false" aria-controls="contact-popover-home">Contact us</button><div class="contact-popover" id="contact-popover-home" role="group" aria-label="Support options" hidden><span class="contact-email">hello.dawr@gmail.com</span><div class="contact-actions"><a class="contact-action primary" href="mailto:hello.dawr@gmail.com?subject=DAWR%20Support">Email us</a><button class="contact-action" type="button" data-copy-email aria-label="Copy support email address"><span data-copy-label aria-live="polite">Copy email</span></button></div></div></div></div></div>
+        <div class="container footer-row"><span class="footer-brand">DAWR</span><div class="footer-links" aria-label="Footer navigation"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="https://apps.apple.com/app/id6804812351" target="_blank" rel="noopener noreferrer">App Store</a><a href="https://play.google.com/store/apps/details?id=com.dawr.hijricycletracker" target="_blank" rel="noopener noreferrer">Google Play</a><div class="footer-contact" data-contact-menu><button class="footer-contact-toggle" type="button" aria-expanded="false" aria-controls="contact-popover-home">Contact us</button><div class="contact-popover" id="contact-popover-home" role="group" aria-label="Support options" hidden><span class="contact-email">hello.dawr@gmail.com</span><div class="contact-actions"><a class="contact-action primary" href="mailto:hello.dawr@gmail.com?subject=DAWR%20Support">Email us</a><button class="contact-action" type="button" data-copy-email aria-label="Copy support email address"><span data-copy-label aria-live="polite">Copy email</span></button></div></div></div></div></div>
       </footer>
     </div>
     <script src="assets/contact.js" defer></script>

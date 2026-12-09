@@ -2,7 +2,7 @@
 
 # DAWR Terms of Service
 
-Last Updated: July 2026
+Last Updated: December 2026
 
 Welcome to DAWR.
 
@@ -13,6 +13,8 @@ These Terms of Service ("Terms") govern your use of the DAWR mobile application 
 DAWR is a privacy-first application designed to help Muslim women track their menstrual cycles, fasting, pregnancy and postpartum periods, and related worship.
 
 The app combines Gregorian and Hijri calendars to provide tracking, predictions, reminders, and optional backup features.
+
+DAWR also includes Daily Notes and educational Guidance. The app interface is available in English, French and Arabic.
 
 ## 2. Medical Disclaimer
 
@@ -36,6 +38,8 @@ DAWR is intended to support users in tracking fasting and menstrual-related wors
 
 Features such as qadha tracking and reminders are provided as organisational tools only.
 
+DAWR provides educational Guidance with references. It does not issue personal religious rulings.
+
 Religious rulings and practices may differ between scholars, schools of thought, and individual circumstances. Users remain responsible for making personal religious decisions and, where appropriate, seeking guidance from qualified scholars.
 
 ## 4. Your Data
@@ -43,6 +47,8 @@ Religious rulings and practices may differ between scholars, schools of thought,
 By default, your information is stored locally on your own device.
 
 Cloud backup is entirely optional and only occurs if you choose to connect your Google account and enable Google Drive backup.
+
+Daily Notes form part of your tracking data. They are stored on your device by default and are included when you create a manual backup file or use optional Google Drive backup.
 
 You remain the owner of your personal tracking data.
 

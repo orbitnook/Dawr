@@ -1,0 +1,872 @@
+{
+  "schemaVersion": 2,
+  "items": [
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-01",
+      "imagePath": "/assets/articles/RAM-2027-01/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Your Ramadan will not always look the same",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/your-ramadan-will-not-always-look-the-same/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-02",
+      "imagePath": "/assets/articles/RAM-2027-02/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Begin with intention, not perfection",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/begin-with-intention-not-perfection/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-03",
+      "imagePath": "/assets/articles/RAM-2027-03/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "A Ramadan without fasting",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/a-ramadan-without-fasting/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-04",
+      "imagePath": "/assets/articles/RAM-2027-04/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Ramadan in the middle of real life",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/ramadan-in-the-middle-of-real-life/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-05",
+      "imagePath": "/assets/articles/RAM-2027-05/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "More than the woman preparing Iftar",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/more-than-the-woman-preparing-iftar/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-06",
+      "imagePath": "/assets/articles/RAM-2027-06/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "When your body asks you to slow down",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/when-your-body-asks-you-to-slow-down/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-07",
+      "imagePath": "/assets/articles/RAM-2027-07/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "When your period arrives in Ramadan",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/when-your-period-arrives-in-ramadan/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-08",
+      "imagePath": "/assets/articles/RAM-2027-08/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Ramadan when you live alone",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/ramadan-when-you-live-alone/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-09",
+      "imagePath": "/assets/articles/RAM-2027-09/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Making space for her Ramadan",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/making-space-for-her-ramadan/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-10",
+      "imagePath": "/assets/articles/RAM-2027-10/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "When everyone else's Ramadan looks better than yours",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/when-everyone-elses-ramadan-looks-better-than-yours/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-11",
+      "imagePath": "/assets/articles/RAM-2027-11/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Your first Ramadan as a mother",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/your-first-ramadan-as-a-mother/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-12",
+      "imagePath": "/assets/articles/RAM-2027-12/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Small deeds, lasting rewards",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/small-deeds-lasting-rewards/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-13",
+      "imagePath": "/assets/articles/RAM-2027-13/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "The women who carried knowledge",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/the-women-who-carried-knowledge/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-14",
+      "imagePath": "/assets/articles/RAM-2027-14/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Nourishing yourself through Ramadan",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/nourishing-yourself-through-ramadan/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-15",
+      "imagePath": "/assets/articles/RAM-2027-15/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Halfway through, and feeling behind",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/halfway-through-and-feeling-behind/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-16",
+      "imagePath": "/assets/articles/RAM-2027-16/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Ramadan during pregnancy and breastfeeding",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/ramadan-during-pregnancy-and-breastfeeding/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-17",
+      "imagePath": "/assets/articles/RAM-2027-17/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Charity beyond your wallet",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/charity-beyond-your-wallet/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-18",
+      "imagePath": "/assets/articles/RAM-2027-18/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "When Ramadan doesn't feel spiritually transformative",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/when-ramadan-doesnt-feel-spiritually-transformative/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-19",
+      "imagePath": "/assets/articles/RAM-2027-19/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Making du'a in the middle of ordinary life",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/making-dua-in-the-middle-of-ordinary-life/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-20",
+      "imagePath": "/assets/articles/RAM-2027-20/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Preparing for the last ten nights",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/preparing-for-the-last-ten-nights/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-21",
+      "imagePath": "/assets/articles/RAM-2027-21/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "When your period arrives in the last ten nights",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/when-your-period-arrives-in-the-last-ten-nights/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-22",
+      "imagePath": "/assets/articles/RAM-2027-22/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Seeking Laylatul Qadr in your circumstances",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/seeking-laylatul-qadr-in-your-circumstances/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-23",
+      "imagePath": "/assets/articles/RAM-2027-23/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "When you cannot finish the Quran this Ramadan",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/when-you-cannot-finish-the-quran-this-ramadan/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-24",
+      "imagePath": "/assets/articles/RAM-2027-24/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "The quiet worship of seeking forgiveness",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/the-quiet-worship-of-seeking-forgiveness/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-25",
+      "imagePath": "/assets/articles/RAM-2027-25/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Ramadan through the eyes of a caregiver",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/ramadan-through-the-eyes-of-a-caregiver/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-26",
+      "imagePath": "/assets/articles/RAM-2027-26/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "When exhaustion meets devotion",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/when-exhaustion-meets-devotion/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-27",
+      "imagePath": "/assets/articles/RAM-2027-27/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Beyond the Ramadan checklist",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/beyond-the-ramadan-checklist/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-28",
+      "imagePath": "/assets/articles/RAM-2027-28/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Keeping track of the fasts you missed",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/keeping-track-of-the-fasts-you-missed/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-29",
+      "imagePath": "/assets/articles/RAM-2027-29/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "What has Ramadan taught you about yourself?",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/what-has-ramadan-taught-you-about-yourself/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAM-2027-30",
+      "imagePath": "/assets/articles/RAM-2027-30/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Ramadan is ending, but your journey continues",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/ramadan/ramadan-is-ending-but-your-journey-continues/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "SHW-2027-01",
+      "imagePath": "/assets/articles/SHW-2027-01/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Don't leave your worship in Ramadan",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/shawwal/dont-leave-your-worship-in-ramadan/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "SHW-2027-02",
+      "imagePath": "/assets/articles/SHW-2027-02/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Six days, a year of reward",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/shawwal/six-days-a-year-of-reward/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "SHW-2027-03",
+      "imagePath": "/assets/articles/SHW-2027-03/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Beyond hunger and thirst",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/shawwal/beyond-hunger-and-thirst/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "SHW-2027-04",
+      "imagePath": "/assets/articles/SHW-2027-04/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Small deeds, lasting change",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/shawwal/small-deeds-lasting-change/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "SHW-2027-05",
+      "imagePath": "/assets/articles/SHW-2027-05/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Make good habits easier",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/shawwal/make-good-habits-easier/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "SHW-2027-06",
+      "imagePath": "/assets/articles/SHW-2027-06/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "When your routine is interrupted",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/shawwal/when-your-routine-is-interrupted/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "SHW-2027-07",
+      "imagePath": "/assets/articles/SHW-2027-07/carousel-cover.jpg",
+      "metadata": {
+        "en": {
+          "title": "Who are you becoming after Ramadan?",
+          "actionLabel": "Read reflection"
+        }
+      },
+      "destination": {
+        "kind": "article",
+        "url": "https://dawrapp.netlify.app/articles/en/shawwal/who-are-you-becoming-after-ramadan/",
+        "locale": "en"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "RAMADAN-MUBARAK-1448",
+      "imagePath": null,
+      "metadata": {
+        "en": {
+          "title": "Ramadan Mubarak",
+          "actionLabel": "View greeting"
+        }
+      },
+      "destination": {
+        "kind": "greeting",
+        "occasion": "ramadan"
+      }
+    },
+    {
+      "startsAt": "2027-02-01T00:00:00Z",
+      "endsAt": "2027-04-01T00:00:00Z",
+      "priority": 0,
+      "id": "EID-MUBARAK-1448",
+      "imagePath": null,
+      "metadata": {
+        "en": {
+          "title": "Eid Mubarak",
+          "actionLabel": "View greeting"
+        }
+      },
+      "destination": {
+        "kind": "greeting",
+        "occasion": "eid"
+      }
+    }
+  ],
+  "campaigns": [
+    {
+      "hijriYear": 1448,
+      "hijriMonth": 9,
+      "days": {
+        "1": [
+          "RAM-2027-01",
+          "RAMADAN-MUBARAK-1448"
+        ],
+        "2": [
+          "RAM-2027-02",
+          "RAM-2027-01"
+        ],
+        "3": [
+          "RAM-2027-03",
+          "RAM-2027-02"
+        ],
+        "4": [
+          "RAM-2027-04",
+          "RAM-2027-03"
+        ],
+        "5": [
+          "RAM-2027-05",
+          "RAM-2027-04"
+        ],
+        "6": [
+          "RAM-2027-06",
+          "RAM-2027-05"
+        ],
+        "7": [
+          "RAM-2027-07",
+          "RAM-2027-06"
+        ],
+        "8": [
+          "RAM-2027-08",
+          "RAM-2027-07"
+        ],
+        "9": [
+          "RAM-2027-09",
+          "RAM-2027-08"
+        ],
+        "10": [
+          "RAM-2027-10",
+          "RAM-2027-09"
+        ],
+        "11": [
+          "RAM-2027-11",
+          "RAM-2027-10"
+        ],
+        "12": [
+          "RAM-2027-12",
+          "RAM-2027-11"
+        ],
+        "13": [
+          "RAM-2027-13",
+          "RAM-2027-12"
+        ],
+        "14": [
+          "RAM-2027-14",
+          "RAM-2027-13"
+        ],
+        "15": [
+          "RAM-2027-15",
+          "RAM-2027-14"
+        ],
+        "16": [
+          "RAM-2027-16",
+          "RAM-2027-15"
+        ],
+        "17": [
+          "RAM-2027-17",
+          "RAM-2027-16"
+        ],
+        "18": [
+          "RAM-2027-18",
+          "RAM-2027-17"
+        ],
+        "19": [
+          "RAM-2027-19",
+          "RAM-2027-18"
+        ],
+        "20": [
+          "RAM-2027-20",
+          "RAM-2027-19"
+        ],
+        "21": [
+          "RAM-2027-21",
+          "RAM-2027-20"
+        ],
+        "22": [
+          "RAM-2027-22",
+          "RAM-2027-21"
+        ],
+        "23": [
+          "RAM-2027-23",
+          "RAM-2027-22"
+        ],
+        "24": [
+          "RAM-2027-24",
+          "RAM-2027-23"
+        ],
+        "25": [
+          "RAM-2027-25",
+          "RAM-2027-24"
+        ],
+        "26": [
+          "RAM-2027-26",
+          "RAM-2027-25"
+        ],
+        "27": [
+          "RAM-2027-27",
+          "RAM-2027-26"
+        ],
+        "28": [
+          "RAM-2027-28",
+          "RAM-2027-27"
+        ],
+        "29": [
+          "RAM-2027-29",
+          "RAM-2027-28"
+        ],
+        "30": [
+          "RAM-2027-30",
+          "RAM-2027-29"
+        ]
+      }
+    },
+    {
+      "hijriYear": 1448,
+      "hijriMonth": 10,
+      "days": {
+        "1": [
+          "EID-MUBARAK-1448"
+        ],
+        "2": [
+          "SHW-2027-01"
+        ],
+        "3": [
+          "SHW-2027-02",
+          "SHW-2027-01"
+        ],
+        "4": [
+          "SHW-2027-03",
+          "SHW-2027-02"
+        ],
+        "5": [
+          "SHW-2027-04",
+          "SHW-2027-03"
+        ],
+        "6": [
+          "SHW-2027-05",
+          "SHW-2027-04"
+        ],
+        "7": [
+          "SHW-2027-06",
+          "SHW-2027-05"
+        ],
+        "8": [
+          "SHW-2027-07",
+          "SHW-2027-06"
+        ],
+        "9": [
+          "SHW-2027-07"
+        ]
+      }
+    }
+  ]
+}
